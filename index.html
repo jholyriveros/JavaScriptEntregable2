@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Simulador de Inscripciones</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <h1>Simulador de Inscripciones</h1>
+
+  <form id="formInscripcion">
+    <input type="text" id="nombre" placeholder="Nombre" required>
+    <input type="email" id="correo" placeholder="Correo" required>
+    <input type="number" id="edad" placeholder="Edad" min="18" max="100" required>
+    
+    <select id="nivel" required>
+      <option value="">-- Selecciona nivel --</option>
+      <option value="Básico">Básico</option>
+      <option value="Intermedio">Intermedio</option>
+      <option value="Avanzado">Avanzado</option>
+    </select>
+
+    <button type="submit">Agregar</button>
+  </form>
+
+  <h2>Lista de inscripciones</h2>
+  <ul id="lista"></ul>
+
+  <button id="borrarTodo">Borrar todas las inscripciones</button>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
